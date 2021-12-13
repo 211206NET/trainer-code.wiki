@@ -19,6 +19,7 @@ The store app is a software that helps customers purchase products from your bus
 - StoreFront
 - Order
 - Product
+- Inventory
 ### Note
 Add as much models as you would need for your design
 

@@ -5,19 +5,19 @@ The store app is a software that helps customers purchase products from your bus
 ## Functionality
 - add a new customer ("sign up")
 - search customers by name("log in")
-- view location inventory
-- place orders to store locations for customers
+- view storefront inventory
+- place orders to a store location for customers
 - The customer should be able to purchase multiple products
 - view order history of customer
-- view order history of location
+- view order history of storefront
 - display details of an order
 - Order histories should have the option to be sorted by date (latest to oldest and vice versa) or cost (least expensive to most expensive)
 - The manager should be able to replenish inventory
 
 ## Models
 - Customer
-- Location
-- Orders
+- StoreFront
+- Order
 - Product
 ### Note
 Add as much models as you would need for your design

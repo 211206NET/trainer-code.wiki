@@ -1,3 +1,5 @@
+These are advices given by graduating associates to people who're just starting the training program.
+
 - Ask for advice. Give help where you can. Cooperate with your batchmates, they'll be good friends to have moving into staging.
 - They should make sure to research terms for themselves if something doesn't click right away so they can come to their own sense of understanding
 Work with people early on since you have to work with them at the end

@@ -3,10 +3,10 @@
 The store app is a software that helps customers purchase products from your business. Designed with functionality that would make virtual shopping much simpler!
 
 ## Functionality
-- add a new customer ("sign up")
-- search customers by name("log in")
-- view storefront inventory
-- place orders to a store location for customers
+_**_- add a new customer ("sign up")_**_
+_**_- search customers by name("log in")_**_
+_**_- view storefront inventory_**_
+_**_- place orders to a store location for customers_**_
 - The customer should be able to purchase multiple products
 - view order history of customer
 - view order history of storefront
